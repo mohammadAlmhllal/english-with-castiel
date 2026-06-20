@@ -1,0 +1,254 @@
+{
+  "present_simple": {
+    "title": "Present Simple (المضارع البسيط)",
+    "description": "الحقائق، العادات، والجداول الزمنية.",
+    "formula": {
+      "affirmative": "Subject + Verb (base) / s/es",
+      "negative": "Subject + do/does + not + Verb (base)",
+      "interrogative": "Do/Does + Subject + Verb (base)?"
+    },
+    "keywords": [
+      "always",
+      "usually",
+      "often",
+      "every day"
+    ],
+    "examples": [
+      "(+) He works at INZO.",
+      "(-) He does not work at INZO.",
+      "(?) Does he work at INZO?",
+      "(+) The sun rises in the east.",
+      "(-) The sun does not rise in the east.",
+      "(?) Does the sun rise in the east?"
+    ]
+  },
+  "present_continuous": {
+    "title": "Present Continuous (المضارع المستمر)",
+    "description": "أفعال تحدث الآن أو مواقف مؤقتة.",
+    "formula": {
+      "affirmative": "Subject + am/is/are + Verb-ing",
+      "negative": "Subject + am/is/are + not + Verb-ing",
+      "interrogative": "Am/Is/Are + Subject + Verb-ing?"
+    },
+    "keywords": [
+      "now",
+      "at the moment",
+      "currently"
+    ],
+    "examples": [
+      "(+) I am designing the campaign now.",
+      "(-) I am not designing the campaign now.",
+      "(?) Are you designing the campaign now?",
+      "(+) They are trading today.",
+      "(-) They are not trading today.",
+      "(?) Are they trading today?"
+    ]
+  },
+  "present_perfect": {
+    "title": "Present Perfect (المضارع التام)",
+    "description": "حدث وقع في الماضي وله أثر في الحاضر.",
+    "formula": {
+      "affirmative": "Subject + have/has + V3",
+      "negative": "Subject + have/has + not + V3",
+      "interrogative": "Have/Has + Subject + V3?"
+    },
+    "keywords": [
+      "already",
+      "yet",
+      "just",
+      "since",
+      "for"
+    ],
+    "examples": [
+      "(+) We have finished the project.",
+      "(-) We have not finished the project.",
+      "(?) Have we finished the project?",
+      "(+) She has worked here for years.",
+      "(-) She has not worked here for years.",
+      "(?) Has she worked here for years?"
+    ]
+  },
+  "present_perfect_continuous": {
+    "title": "Present Perfect Continuous (المضارع التام المستمر)",
+    "description": "حدث بدأ في الماضي وما زال مستمراً حتى الآن.",
+    "formula": {
+      "affirmative": "Subject + have/has + been + Verb-ing",
+      "negative": "Subject + have/has + not + been + Verb-ing",
+      "interrogative": "Have/Has + Subject + been + Verb-ing?"
+    },
+    "keywords": [
+      "for",
+      "since",
+      "lately"
+    ],
+    "examples": [
+      "(+) I have been analyzing data all day.",
+      "(-) I have not been analyzing data all day.",
+      "(?) Have you been analyzing data all day?",
+      "(+) They have been trading since morning.",
+      "(-) They have not been trading since morning.",
+      "(?) Have they been trading since morning?"
+    ]
+  },
+  "past_simple": {
+    "title": "Past Simple (الماضي البسيط)",
+    "description": "حدث بدأ وانتهى في وقت محدد في الماضي.",
+    "formula": {
+      "affirmative": "Subject + V2 (ed/irregular)",
+      "negative": "Subject + did + not + Verb (base)",
+      "interrogative": "Did + Subject + Verb (base)?"
+    },
+    "keywords": [
+      "yesterday",
+      "last week",
+      "ago",
+      "in 2023"
+    ],
+    "examples": [
+      "(+) We launched the brand in 2023.",
+      "(-) We did not launch the brand in 2023.",
+      "(?) Did we launch the brand in 2023?",
+      "(+) He saw the email.",
+      "(-) He did not see the email.",
+      "(?) Did he see the email?"
+    ]
+  },
+  "past_continuous": {
+    "title": "Past Continuous (الماضي المستمر)",
+    "description": "حدث كان مستمراً في لحظة معينة في الماضي.",
+    "formula": {
+      "affirmative": "Subject + was/were + Verb-ing",
+      "negative": "Subject + was/were + not + Verb-ing",
+      "interrogative": "Was/Were + Subject + Verb-ing?"
+    },
+    "keywords": [
+      "while",
+      "as",
+      "at that moment"
+    ],
+    "examples": [
+      "(+) I was writing the script while he called.",
+      "(-) I was not writing the script while he called.",
+      "(?) Was I writing the script while he called?",
+      "(+) They were working.",
+      "(-) They were not working.",
+      "(?) Were they working?"
+    ]
+  },
+  "past_perfect": {
+    "title": "Past Perfect (الماضي التام)",
+    "description": "حدث تم قبل حدث آخر في الماضي.",
+    "formula": {
+      "affirmative": "Subject + had + V3",
+      "negative": "Subject + had + not + V3",
+      "interrogative": "Had + Subject + V3?"
+    },
+    "keywords": [
+      "before",
+      "after",
+      "already",
+      "by the time"
+    ],
+    "examples": [
+      "(+) He had finished the task before the meeting started.",
+      "(-) He had not finished the task before the meeting started.",
+      "(?) Had he finished the task before the meeting started?"
+    ]
+  },
+  "past_perfect_continuous": {
+    "title": "Past Perfect Continuous (الماضي التام المستمر)",
+    "description": "حدث كان مستمراً لفترة قبل حدث آخر في الماضي.",
+    "formula": {
+      "affirmative": "Subject + had + been + Verb-ing",
+      "negative": "Subject + had + not + been + Verb-ing",
+      "interrogative": "Had + Subject + been + Verb-ing?"
+    },
+    "keywords": [
+      "for",
+      "since",
+      "before"
+    ],
+    "examples": [
+      "(+) She had been working at INZO for years before she moved.",
+      "(-) She had not been working at INZO for years before she moved.",
+      "(?) Had she been working at INZO for years before she moved?"
+    ]
+  },
+  "future_simple": {
+    "title": "Future Simple (المستقبل البسيط)",
+    "description": "قرار سريع، تنبؤ، أو وعد مستقبلي.",
+    "formula": {
+      "affirmative": "Subject + will + Verb (base)",
+      "negative": "Subject + will + not + Verb (base)",
+      "interrogative": "Will + Subject + Verb (base)?"
+    },
+    "keywords": [
+      "tomorrow",
+      "next week",
+      "soon",
+      "in the future"
+    ],
+    "examples": [
+      "(+) I will send the files tomorrow.",
+      "(-) I will not send the files tomorrow.",
+      "(?) Will I send the files tomorrow?",
+      "(+) We will lose this opportunity.",
+      "(-) We will not lose this opportunity.",
+      "(?) Will we lose this opportunity?"
+    ]
+  },
+  "future_continuous": {
+    "title": "Future Continuous (المستقبل المستمر)",
+    "description": "حدث سيكون مستمراً في وقت محدد في المستقبل.",
+    "formula": {
+      "affirmative": "Subject + will + be + Verb-ing",
+      "negative": "Subject + will + not + be + Verb-ing",
+      "interrogative": "Will + Subject + be + Verb-ing?"
+    },
+    "keywords": [
+      "at this time tomorrow",
+      "this time next week"
+    ],
+    "examples": [
+      "(+) We will be launching the new contest this time next week.",
+      "(-) We will not be launching the new contest this time next week.",
+      "(?) Will we be launching the new contest this time next week?"
+    ]
+  },
+  "future_perfect": {
+    "title": "Future Perfect (المستقبل التام)",
+    "description": "حدث سينتهي قبل وقت معين في المستقبل.",
+    "formula": {
+      "affirmative": "Subject + will + have + V3",
+      "negative": "Subject + will + not + have + V3",
+      "interrogative": "Will + Subject + have + V3?"
+    },
+    "keywords": [
+      "by the time",
+      "by next year"
+    ],
+    "examples": [
+      "(+) By next year, I will have finished my certification.",
+      "(-) By next year, I will not have finished my certification.",
+      "(?) Will I have finished my certification by next year?"
+    ]
+  },
+  "future_perfect_continuous": {
+    "title": "Future Perfect Continuous (المستقبل التام المستمر)",
+    "description": "تركيز على طول فترة استمرار حدث سيصل لنقطة معينة في المستقبل.",
+    "formula": {
+      "affirmative": "Subject + will + have + been + Verb-ing",
+      "negative": "Subject + will + not + have + been + Verb-ing",
+      "interrogative": "Will + Subject + have + been + Verb-ing?"
+    },
+    "keywords": [
+      "by next month for",
+      "by the end of this year for"
+    ],
+    "examples": [
+      "(+) By next month, I will have been working here for three years.",
+      "(-) By next month, I will not have been working here for three years.",
+      "(?) Will I have been working here for three years by next month?"
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "present_simple": {
+    "affirmative": [
+      { "q": "She ___ to school every day. (go)", "a": "goes" },
+      { "q": "He ___ coffee every morning. (drink)", "a": "drinks" },
+      { "q": "The sun ___ in the east. (rise)", "a": "rises" },
+      { "q": "They ___ English at school. (study)", "a": "study" },
+      { "q": "My brother ___ in London. (live)", "a": "lives" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ to school on Sundays. (go)", "a": "does not go" },
+      { "q": "He ___ ___ meat. (eat)", "a": "does not eat" },
+      { "q": "They ___ ___ TV at night. (watch)", "a": "do not watch" },
+      { "q": "My sister ___ ___ early. (wake up)", "a": "does not wake up" },
+      { "q": "We ___ ___ in this city. (work)", "a": "do not work" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ to the gym? (go)", "a": "Does she go" },
+      { "q": "___ he ___ English? (speak)", "a": "Does he speak" },
+      { "q": "___ they ___ here? (live)", "a": "Do they live" },
+      { "q": "___ your father ___ coffee? (drink)", "a": "Does your father drink" },
+      { "q": "___ you ___ this song? (like)", "a": "Do you like" }
+    ]
+  },
+  "present_continuous": {
+    "affirmative": [
+      { "q": "She ___ a book right now. (read)", "a": "is reading" },
+      { "q": "They ___ football at the moment. (play)", "a": "are playing" },
+      { "q": "I ___ for my exam this week. (study)", "a": "am studying" },
+      { "q": "He ___ to music now. (listen)", "a": "is listening" },
+      { "q": "We ___ a new project currently. (build)", "a": "are building" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ TV right now. (watch)", "a": "is not watching" },
+      { "q": "They ___ ___ lunch at the moment. (have)", "a": "are not having" },
+      { "q": "I ___ ___ now. (sleep)", "a": "am not sleeping" },
+      { "q": "He ___ ___ today. (work)", "a": "is not working" },
+      { "q": "We ___ ___ to music now. (listen)", "a": "are not listening" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ right now? (study)", "a": "Is she studying" },
+      { "q": "___ they ___ football? (play)", "a": "Are they playing" },
+      { "q": "___ he ___ the phone? (use)", "a": "Is he using" },
+      { "q": "___ you ___ at the moment? (work)", "a": "Are you working" },
+      { "q": "___ the children ___? (sleep)", "a": "Are the children sleeping" }
+    ]
+  },
+  "present_perfect": {
+    "affirmative": [
+      { "q": "She ___ already ___ her homework. (finish)", "a": "has already finished" },
+      { "q": "They ___ just ___ the meeting. (end)", "a": "have just ended" },
+      { "q": "I ___ never ___ sushi. (eat)", "a": "have never eaten" },
+      { "q": "He ___ ___ here for 5 years. (work)", "a": "has worked" },
+      { "q": "We ___ ___ this film before. (see)", "a": "have seen" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ yet. (arrive)", "a": "has not arrived" },
+      { "q": "They ___ ___ the report. (write)", "a": "have not written" },
+      { "q": "I ___ ___ him since Monday. (see)", "a": "have not seen" },
+      { "q": "He ___ ___ the email yet. (send)", "a": "has not sent" },
+      { "q": "We ___ ___ a decision yet. (make)", "a": "have not made" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ her keys? (find)", "a": "Has she found" },
+      { "q": "___ they ___ the project? (finish)", "a": "Have they finished" },
+      { "q": "___ you ever ___ to Paris? (be)", "a": "Have you ever been" },
+      { "q": "___ he ___ the contract? (sign)", "a": "Has he signed" },
+      { "q": "___ we ___ this before? (do)", "a": "Have we done" }
+    ]
+  },
+  "present_perfect_continuous": {
+    "affirmative": [
+      { "q": "She ___ ___ ___ all morning. (study)", "a": "has been studying" },
+      { "q": "They ___ ___ ___ since 8 AM. (work)", "a": "have been working" },
+      { "q": "I ___ ___ ___ for two hours. (wait)", "a": "have been waiting" },
+      { "q": "He ___ ___ ___ a lot lately. (travel)", "a": "has been travelling" },
+      { "q": "We ___ ___ ___ English for a year. (learn)", "a": "have been learning" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ ___ well lately. (sleep)", "a": "has not been sleeping" },
+      { "q": "They ___ ___ ___ long. (wait)", "a": "have not been waiting" },
+      { "q": "I ___ ___ ___ recently. (exercise)", "a": "have not been exercising" },
+      { "q": "He ___ ___ ___ the truth. (tell)", "a": "has not been telling" },
+      { "q": "We ___ ___ ___ since last year. (meet)", "a": "have not been meeting" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ ___ long? (wait)", "a": "Has she been waiting" },
+      { "q": "___ they ___ ___ here for years? (live)", "a": "Have they been living" },
+      { "q": "___ he ___ ___ lately? (exercise)", "a": "Has he been exercising" },
+      { "q": "___ you ___ ___ English? (study)", "a": "Have you been studying" },
+      { "q": "___ we ___ ___ enough? (practice)", "a": "Have we been practising" }
+    ]
+  },
+  "past_simple": {
+    "affirmative": [
+      { "q": "She ___ a great film last night. (watch)", "a": "watched" },
+      { "q": "He ___ to London last year. (go)", "a": "went" },
+      { "q": "They ___ the contract yesterday. (sign)", "a": "signed" },
+      { "q": "I ___ coffee this morning. (drink)", "a": "drank" },
+      { "q": "We ___ our exams in June. (pass)", "a": "passed" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ the party. (attend)", "a": "did not attend" },
+      { "q": "He ___ ___ the email. (send)", "a": "did not send" },
+      { "q": "They ___ ___ the match. (win)", "a": "did not win" },
+      { "q": "I ___ ___ him yesterday. (see)", "a": "did not see" },
+      { "q": "We ___ ___ on time. (arrive)", "a": "did not arrive" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ the meeting? (attend)", "a": "Did she attend" },
+      { "q": "___ he ___ the report? (write)", "a": "Did he write" },
+      { "q": "___ they ___ the project? (finish)", "a": "Did they finish" },
+      { "q": "___ you ___ a good time? (have)", "a": "Did you have" },
+      { "q": "___ we ___ on time? (arrive)", "a": "Did we arrive" }
+    ]
+  },
+  "past_continuous": {
+    "affirmative": [
+      { "q": "She ___ when I called her. (study)", "a": "was studying" },
+      { "q": "They ___ dinner when we arrived. (have)", "a": "were having" },
+      { "q": "I ___ a letter at 9 PM. (write)", "a": "was writing" },
+      { "q": "He ___ to music when she entered. (listen)", "a": "was listening" },
+      { "q": "We ___ football at that time. (play)", "a": "were playing" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ when I arrived. (sleep)", "a": "was not sleeping" },
+      { "q": "They ___ ___ at noon. (work)", "a": "were not working" },
+      { "q": "I ___ ___ when he called. (eat)", "a": "was not eating" },
+      { "q": "He ___ ___ at 8 PM. (study)", "a": "was not studying" },
+      { "q": "We ___ ___ yesterday evening. (rest)", "a": "were not resting" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ when you called? (sleep)", "a": "Was she sleeping" },
+      { "q": "___ they ___ at 6 PM? (work)", "a": "Were they working" },
+      { "q": "___ he ___ TV all night? (watch)", "a": "Was he watching" },
+      { "q": "___ you ___ when I texted? (drive)", "a": "Were you driving" },
+      { "q": "___ we ___ in the right direction? (go)", "a": "Were we going" }
+    ]
+  },
+  "past_perfect": {
+    "affirmative": [
+      { "q": "She ___ already ___ when I arrived. (leave)", "a": "had already left" },
+      { "q": "They ___ the work before the deadline. (finish)", "a": "had finished" },
+      { "q": "I ___ him before the meeting. (meet)", "a": "had met" },
+      { "q": "He ___ the report before she asked. (send)", "a": "had sent" },
+      { "q": "We ___ the film before they recommended it. (see)", "a": "had seen" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ the book before the exam. (read)", "a": "had not read" },
+      { "q": "They ___ ___ before they tried. (practise)", "a": "had not practised" },
+      { "q": "I ___ ___ the contract before signing. (check)", "a": "had not checked" },
+      { "q": "He ___ ___ English before moving abroad. (study)", "a": "had not studied" },
+      { "q": "We ___ ___ the results when she called. (receive)", "a": "had not received" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ before they left? (eat)", "a": "Had she eaten" },
+      { "q": "___ they ___ the project before the deadline? (finish)", "a": "Had they finished" },
+      { "q": "___ he ___ before the interview? (prepare)", "a": "Had he prepared" },
+      { "q": "___ you ___ him before the party? (meet)", "a": "Had you met" },
+      { "q": "___ we ___ the tickets before they sold out? (buy)", "a": "Had we bought" }
+    ]
+  },
+  "past_perfect_continuous": {
+    "affirmative": [
+      { "q": "She ___ ___ ___ for two hours when he arrived. (work)", "a": "had been working" },
+      { "q": "They ___ ___ ___ since morning. (wait)", "a": "had been waiting" },
+      { "q": "I ___ ___ ___ English for a year before I moved. (study)", "a": "had been studying" },
+      { "q": "He ___ ___ ___ when the accident happened. (drive)", "a": "had been driving" },
+      { "q": "We ___ ___ ___ before we changed the plan. (meet)", "a": "had been meeting" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ ___ long when I arrived. (wait)", "a": "had not been waiting" },
+      { "q": "They ___ ___ ___ before starting the project. (plan)", "a": "had not been planning" },
+      { "q": "I ___ ___ ___ well before I saw the doctor. (sleep)", "a": "had not been sleeping" },
+      { "q": "He ___ ___ ___ seriously before the exam. (study)", "a": "had not been studying" },
+      { "q": "We ___ ___ ___ enough before the match. (train)", "a": "had not been training" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ ___ before the interview? (prepare)", "a": "Had she been preparing" },
+      { "q": "___ they ___ ___ long when you found them? (wait)", "a": "Had they been waiting" },
+      { "q": "___ he ___ ___ before the accident? (drive)", "a": "Had he been driving" },
+      { "q": "___ you ___ ___ when I called? (sleep)", "a": "Had you been sleeping" },
+      { "q": "___ we ___ ___ the right way? (practise)", "a": "Had we been practising" }
+    ]
+  },
+  "future_simple": {
+    "affirmative": [
+      { "q": "She ___ the email tomorrow. (send)", "a": "will send" },
+      { "q": "They ___ here next week. (arrive)", "a": "will arrive" },
+      { "q": "I ___ you later. (call)", "a": "will call" },
+      { "q": "He ___ a new job soon. (find)", "a": "will find" },
+      { "q": "We ___ the project by Friday. (finish)", "a": "will finish" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ the meeting. (attend)", "a": "will not attend" },
+      { "q": "They ___ ___ here tomorrow. (come)", "a": "will not come" },
+      { "q": "I ___ ___ that. (do)", "a": "will not do" },
+      { "q": "He ___ ___ without your help. (succeed)", "a": "will not succeed" },
+      { "q": "We ___ ___ late. (be)", "a": "will not be" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ the project on time? (finish)", "a": "Will she finish" },
+      { "q": "___ they ___ tomorrow? (come)", "a": "Will they come" },
+      { "q": "___ he ___ the test? (pass)", "a": "Will he pass" },
+      { "q": "___ you ___ me? (help)", "a": "Will you help" },
+      { "q": "___ we ___ in time? (arrive)", "a": "Will we arrive" }
+    ]
+  },
+  "future_continuous": {
+    "affirmative": [
+      { "q": "She ___ ___ ___ at 8 PM tomorrow. (study)", "a": "will be studying" },
+      { "q": "They ___ ___ ___ this time next week. (travel)", "a": "will be travelling" },
+      { "q": "I ___ ___ ___ all morning. (work)", "a": "will be working" },
+      { "q": "He ___ ___ ___ when you arrive. (sleep)", "a": "will be sleeping" },
+      { "q": "We ___ ___ ___ the project at noon. (present)", "a": "will be presenting" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ ___ at that time. (work)", "a": "will not be working" },
+      { "q": "They ___ ___ ___ tomorrow night. (study)", "a": "will not be studying" },
+      { "q": "I ___ ___ ___ when you arrive. (sleep)", "a": "will not be sleeping" },
+      { "q": "He ___ ___ ___ during the holiday. (work)", "a": "will not be working" },
+      { "q": "We ___ ___ ___ on Saturday. (meet)", "a": "will not be meeting" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ ___ at midnight? (work)", "a": "Will she be working" },
+      { "q": "___ they ___ ___ this time tomorrow? (travel)", "a": "Will they be travelling" },
+      { "q": "___ he ___ ___ when I call? (sleep)", "a": "Will he be sleeping" },
+      { "q": "___ you ___ ___ all day? (study)", "a": "Will you be studying" },
+      { "q": "___ we ___ ___ at 5 PM? (meet)", "a": "Will we be meeting" }
+    ]
+  },
+  "future_perfect": {
+    "affirmative": [
+      { "q": "She ___ ___ ___ the project by Monday. (finish)", "a": "will have finished" },
+      { "q": "They ___ ___ ___ by the time we arrive. (leave)", "a": "will have left" },
+      { "q": "I ___ ___ ___ the book by tomorrow. (read)", "a": "will have read" },
+      { "q": "He ___ ___ ___ 10 years here by 2030. (work)", "a": "will have worked" },
+      { "q": "We ___ ___ ___ all the lessons by next month. (complete)", "a": "will have completed" }
+    ],
+    "negative": [
+      { "q": "She ___ ___ ___ before you arrive. (leave)", "a": "will not have left" },
+      { "q": "They ___ ___ ___ by then. (decide)", "a": "will not have decided" },
+      { "q": "I ___ ___ ___ the task by noon. (finish)", "a": "will not have finished" },
+      { "q": "He ___ ___ ___ his degree by next year. (complete)", "a": "will not have completed" },
+      { "q": "We ___ ___ ___ enough by then. (save)", "a": "will not have saved" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ ___ the report by Friday? (write)", "a": "Will she have written" },
+      { "q": "___ they ___ ___ before we arrive? (leave)", "a": "Will they have left" },
+      { "q": "___ he ___ ___ the course by June? (finish)", "a": "Will he have finished" },
+      { "q": "___ you ___ ___ by then? (recover)", "a": "Will you have recovered" },
+      { "q": "___ we ___ ___ enough money by next year? (save)", "a": "Will we have saved" }
+    ]
+  },
+  "future_perfect_continuous": {
+    "affirmative": [
+      { "q": "By 2030, she ___ ___ ___ ___ for 10 years. (teach)", "a": "will have been teaching" },
+      { "q": "By next month, they ___ ___ ___ ___ here for a year. (live)", "a": "will have been living" },
+      { "q": "By noon, I ___ ___ ___ ___ for 3 hours. (study)", "a": "will have been studying" },
+      { "q": "By next year, he ___ ___ ___ ___ for 5 years. (work)", "a": "will have been working" },
+      { "q": "By Friday, we ___ ___ ___ ___ for a week. (train)", "a": "will have been training" }
+    ],
+    "negative": [
+      { "q": "By then, she ___ ___ ___ ___ long enough. (practise)", "a": "will not have been practising" },
+      { "q": "By that time, they ___ ___ ___ ___ here long. (wait)", "a": "will not have been waiting" },
+      { "q": "By Monday, I ___ ___ ___ ___ enough. (rest)", "a": "will not have been resting" },
+      { "q": "By next month, he ___ ___ ___ ___ seriously. (study)", "a": "will not have been studying" },
+      { "q": "By next year, we ___ ___ ___ ___ together long. (work)", "a": "will not have been working" }
+    ],
+    "interrogative": [
+      { "q": "___ she ___ ___ ___ for 10 years by then? (teach)", "a": "Will she have been teaching" },
+      { "q": "___ they ___ ___ ___ long when we arrive? (wait)", "a": "Will they have been waiting" },
+      { "q": "___ he ___ ___ ___ for a year by June? (study)", "a": "Will he have been studying" },
+      { "q": "___ you ___ ___ ___ long enough by then? (train)", "a": "Will you have been training" },
+      { "q": "___ we ___ ___ ___ here for 5 years by 2028? (live)", "a": "Will we have been living" }
+    ]
+  }
+}

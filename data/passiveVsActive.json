@@ -1,0 +1,40 @@
+{
+  "active_voice": {
+    "title": "Active Voice (المبني للمعلوم)",
+    "description": "يركز على الفاعل (من قام بالفعل).",
+    "focus": "Subject (فاعل) + Verb (فعل) + Object (مفعول به)",
+    "example": "The team finished the project."
+  },
+  "passive_voice": {
+    "title": "Passive Voice (المبني للمجهول)",
+    "description": "يركز على المفعول به (الذي وقع عليه الفعل)، أو عندما يكون الفاعل غير معروف أو غير مهم.",
+    "formula": {
+      "general_rule": "Object + (be) + V3 + (by + Subject)",
+      "present_simple": "Object + am/is/are + V3",
+      "past_simple": "Object + was/were + V3",
+      "future_simple": "Object + will be + V3",
+      "present_continuous": "Object + am/is/are + being + V3",
+      "past_continuous": "Object + was/were + being + V3",
+      "present_perfect": "Object + have/has + been + V3",
+      "past_perfect": "Object + had + been + V3"
+    },
+    "usage_cases": [
+      "عندما لا نعرف من قام بالفعل (مثل: The window was broken).",
+      "عندما يكون الفعل أهم من الفاعل (مثل: The project was finished).",
+      "في التقارير الرسمية والأكاديمية لتبدو أكثر حيادية."
+    ],
+    "tips": [
+      "الفعل دائماً يأتي في التصريف الثالث (V3).",
+      "إذا أردنا ذكر الفاعل نستخدم كلمة 'by'.",
+      "نصيحة ذهبية: دائماً ابحث عن المفعول به في الجملة الأصلية (Active) وضعه في بداية الجملة (Passive)، ثم اختر تصريف فعل (be) الذي يناسب زمن الجملة الأصلية."
+    ],
+    "detailed_examples": {
+      "present_simple": "Active: He writes a report. / Passive: A report is written (by him).",
+      "past_simple": "Active: She cleaned the office. / Passive: The office was cleaned (by her).",
+      "future_simple": "Active: They will sign the contract. / Passive: The contract will be signed.",
+      "present_continuous": "Active: I am fixing the car. / Passive: The car is being fixed.",
+      "present_perfect": "Active: We have deleted the files. / Passive: The files have been deleted.",
+      "past_perfect": "Active: He had prepared the presentation. / Passive: The presentation had been prepared."
+    }
+  }
+}

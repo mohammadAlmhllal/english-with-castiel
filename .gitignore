@@ -1,0 +1,6 @@
+.env
+.history/
+__pycache__/
+*.pyc
+clean-push/
+HEAD-files.txt
